@@ -1,2 +1,5 @@
+description: "Shared root namespace for IETF Requests for Comments."
 homepage: "https://rule.codes"
+readme:
+  family: E
 layer: standards
