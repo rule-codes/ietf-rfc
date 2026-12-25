@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "IETF RFC", targets: ["IETF RFC"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/ietf", branch: "main")
+        .package(url: "https://github.com/rule-codes/ietf-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "IETF RFC",
             dependencies: [
-                .product(name: "IETF", package: "ietf")
+                .product(name: "IETF", package: "ietf-publications")
             ]
         ),
         .testTarget(
